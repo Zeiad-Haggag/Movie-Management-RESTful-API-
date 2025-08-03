@@ -1,0 +1,11 @@
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\Movies.Contacts\bin\Debug\net9.0\Movies.Contacts.deps.json
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\Movies.Contacts\bin\Debug\net9.0\Movies.Contacts.dll
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\Movies.Contacts\bin\Debug\net9.0\Movies.Contacts.pdb
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\Movies.Contacts\obj\Debug\net9.0\Movies.Contacts.GeneratedMSBuildEditorConfig.editorconfig
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\Movies.Contacts\obj\Debug\net9.0\Movies.Contacts.AssemblyInfoInputs.cache
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\Movies.Contacts\obj\Debug\net9.0\Movies.Contacts.AssemblyInfo.cs
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\Movies.Contacts\obj\Debug\net9.0\Movies.Contacts.csproj.CoreCompileInputs.cache
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\Movies.Contacts\obj\Debug\net9.0\Movies.Contacts.dll
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\Movies.Contacts\obj\Debug\net9.0\refint\Movies.Contacts.dll
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\Movies.Contacts\obj\Debug\net9.0\Movies.Contacts.pdb
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\Movies.Contacts\obj\Debug\net9.0\ref\Movies.Contacts.dll

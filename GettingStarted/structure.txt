@@ -1,0 +1,213 @@
+Folder PATH listing
+Volume serial number is 0EAD-4FE6
+D:.
+|   .NET CORE WEB API Projects.csproj
+|   .NET CORE WEB API Projects.http
+|   appsettings.Development.json
+|   appsettings.json
+|   GettingStarted.sln
+|   Program.cs
+|   structure.txt
+|   
++---.vscode
+|       launch.json
+|       tasks.json
+|       
++---bin
+|   \---Debug
+|       \---net9.0
++---Movies.api
+|   |   ApiEndpoints.cs
+|   |   appsettings.Development.json
+|   |   appsettings.json
+|   |   Movies.api.csproj
+|   |   Movies.api.http
+|   |   Program.cs
+|   |   
+|   +---bin
+|   |   \---Debug
+|   |       \---net9.0
+|   |               appsettings.Development.json
+|   |               appsettings.json
+|   |               Microsoft.AspNetCore.OpenApi.dll
+|   |               Microsoft.Extensions.DependencyInjection.Abstractions.dll
+|   |               Microsoft.OpenApi.dll
+|   |               Movies.api.deps.json
+|   |               Movies.api.dll
+|   |               Movies.api.exe
+|   |               Movies.api.pdb
+|   |               Movies.api.runtimeconfig.json
+|   |               Movies.api.staticwebassets.endpoints.json
+|   |               Movies.Application.dll
+|   |               Movies.Application.pdb
+|   |               Movies.Contacts.dll
+|   |               Movies.Contacts.pdb
+|   |               
+|   +---Controllers
+|   |       MoviesController.cs
+|   |       
+|   +---Mapping
+|   |       ContractMapping.cs
+|   |       
+|   +---obj
+|   |   |   Movies.api.csproj.nuget.dgspec.json
+|   |   |   Movies.api.csproj.nuget.g.props
+|   |   |   Movies.api.csproj.nuget.g.targets
+|   |   |   project.assets.json
+|   |   |   project.nuget.cache
+|   |   |   
+|   |   \---Debug
+|   |       \---net9.0
+|   |           |   .NETCoreApp,Version=v9.0.AssemblyAttributes.cs
+|   |           |   apphost.exe
+|   |           |   Movies.api.AssemblyInfo.cs
+|   |           |   Movies.api.AssemblyInfoInputs.cache
+|   |           |   Movies.api.assets.cache
+|   |           |   Movies.api.csproj.AssemblyReference.cache
+|   |           |   Movies.api.csproj.CoreCompileInputs.cache
+|   |           |   Movies.api.csproj.FileListAbsolute.txt
+|   |           |   Movies.api.csproj.Up2Date
+|   |           |   Movies.api.dll
+|   |           |   Movies.api.GeneratedMSBuildEditorConfig.editorconfig
+|   |           |   Movies.api.genruntimeconfig.cache
+|   |           |   Movies.api.GlobalUsings.g.cs
+|   |           |   Movies.api.MvcApplicationPartsAssemblyInfo.cache
+|   |           |   Movies.api.MvcApplicationPartsAssemblyInfo.cs
+|   |           |   Movies.api.pdb
+|   |           |   rbcswa.dswa.cache.json
+|   |           |   rjsmcshtml.dswa.cache.json
+|   |           |   rjsmrazor.dswa.cache.json
+|   |           |   rpswa.dswa.cache.json
+|   |           |   staticwebassets.build.endpoints.json
+|   |           |   staticwebassets.build.json
+|   |           |   staticwebassets.build.json.cache
+|   |           |   
+|   |           +---ref
+|   |           |       Movies.api.dll
+|   |           |       
+|   |           +---refint
+|   |           |       Movies.api.dll
+|   |           |       
+|   |           \---staticwebassets
+|   \---Properties
+|           launchSettings.json
+|           
++---Movies.Application
+|   |   ApplicationServiceCollectionExtensions.cs
+|   |   Class1.cs
+|   |   Movies.Application.csproj
+|   |   
+|   +---bin
+|   |   \---Debug
+|   |       \---net9.0
+|   |               Movies.Application.deps.json
+|   |               Movies.Application.dll
+|   |               Movies.Application.pdb
+|   |               
+|   +---Models
+|   |       Movie.cs
+|   |       
+|   +---obj
+|   |   |   Movies.Application.csproj.nuget.dgspec.json
+|   |   |   Movies.Application.csproj.nuget.g.props
+|   |   |   Movies.Application.csproj.nuget.g.targets
+|   |   |   project.assets.json
+|   |   |   project.nuget.cache
+|   |   |   
+|   |   \---Debug
+|   |       \---net9.0
+|   |           |   .NETCoreApp,Version=v9.0.AssemblyAttributes.cs
+|   |           |   Movies.Application.AssemblyInfo.cs
+|   |           |   Movies.Application.AssemblyInfoInputs.cache
+|   |           |   Movies.Application.assets.cache
+|   |           |   Movies.Application.csproj.AssemblyReference.cache
+|   |           |   Movies.Application.csproj.CoreCompileInputs.cache
+|   |           |   Movies.Application.csproj.FileListAbsolute.txt
+|   |           |   Movies.Application.dll
+|   |           |   Movies.Application.GeneratedMSBuildEditorConfig.editorconfig
+|   |           |   Movies.Application.GlobalUsings.g.cs
+|   |           |   Movies.Application.pdb
+|   |           |   
+|   |           +---ref
+|   |           |       Movies.Application.dll
+|   |           |       
+|   |           \---refint
+|   |                   Movies.Application.dll
+|   |                   
+|   \---Repositories
+|           IMovieRepository.cs
+|           MovieRepository.cs
+|           
++---Movies.Contacts
+|   |   Class1.cs
+|   |   Movies.Contacts.csproj
+|   |   
+|   +---bin
+|   |   \---Debug
+|   |       \---net9.0
+|   |               Movies.Contacts.deps.json
+|   |               Movies.Contacts.dll
+|   |               Movies.Contacts.pdb
+|   |               
+|   +---obj
+|   |   |   Movies.Contacts.csproj.nuget.dgspec.json
+|   |   |   Movies.Contacts.csproj.nuget.g.props
+|   |   |   Movies.Contacts.csproj.nuget.g.targets
+|   |   |   project.assets.json
+|   |   |   project.nuget.cache
+|   |   |   
+|   |   \---Debug
+|   |       \---net9.0
+|   |           |   .NETCoreApp,Version=v9.0.AssemblyAttributes.cs
+|   |           |   Movies.Contacts.AssemblyInfo.cs
+|   |           |   Movies.Contacts.AssemblyInfoInputs.cache
+|   |           |   Movies.Contacts.assets.cache
+|   |           |   Movies.Contacts.csproj.CoreCompileInputs.cache
+|   |           |   Movies.Contacts.csproj.FileListAbsolute.txt
+|   |           |   Movies.Contacts.dll
+|   |           |   Movies.Contacts.GeneratedMSBuildEditorConfig.editorconfig
+|   |           |   Movies.Contacts.GlobalUsings.g.cs
+|   |           |   Movies.Contacts.pdb
+|   |           |   
+|   |           +---ref
+|   |           |       Movies.Contacts.dll
+|   |           |       
+|   |           \---refint
+|   |                   Movies.Contacts.dll
+|   |                   
+|   +---Requests
+|   |       CreateMovieRequest.cs
+|   |       UpdateMovieRequest.cs
+|   |       
+|   \---Responses
+|           MovieResponse.cs
+|           MoviesResponse.cs
+|           
++---obj
+|   |   .NET CORE WEB API Projects.csproj.nuget.dgspec.json
+|   |   .NET CORE WEB API Projects.csproj.nuget.g.props
+|   |   .NET CORE WEB API Projects.csproj.nuget.g.targets
+|   |   project.assets.json
+|   |   project.nuget.cache
+|   |   
+|   \---Debug
+|       \---net9.0
+|           |   .NET CORE WEB API Projects.AssemblyInfo.cs
+|           |   .NET CORE WEB API Projects.AssemblyInfoInputs.cache
+|           |   .NET CORE WEB API Projects.assets.cache
+|           |   .NET CORE WEB API Projects.csproj.AssemblyReference.cache
+|           |   .NET CORE WEB API Projects.csproj.CoreCompileInputs.cache
+|           |   .NET CORE WEB API Projects.csproj.FileListAbsolute.txt
+|           |   .NET CORE WEB API Projects.GeneratedMSBuildEditorConfig.editorconfig
+|           |   .NET CORE WEB API Projects.GlobalUsings.g.cs
+|           |   .NET CORE WEB API Projects.MvcApplicationPartsAssemblyInfo.cache
+|           |   .NET CORE WEB API Projects.MvcApplicationPartsAssemblyInfo.cs
+|           |   .NETCoreApp,Version=v9.0.AssemblyAttributes.cs
+|           |   rpswa.dswa.cache.json
+|           |   
+|           +---ref
+|           +---refint
+|           \---staticwebassets
+\---Properties
+        launchSettings.json
+        

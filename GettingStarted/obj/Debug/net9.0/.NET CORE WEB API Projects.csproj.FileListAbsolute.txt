@@ -1,0 +1,8 @@
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\obj\Debug\net9.0\.NET CORE WEB API Projects.csproj.AssemblyReference.cache
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\obj\Debug\net9.0\.NET CORE WEB API Projects.GeneratedMSBuildEditorConfig.editorconfig
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\obj\Debug\net9.0\.NET CORE WEB API Projects.AssemblyInfoInputs.cache
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\obj\Debug\net9.0\.NET CORE WEB API Projects.AssemblyInfo.cs
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\obj\Debug\net9.0\.NET CORE WEB API Projects.csproj.CoreCompileInputs.cache
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\obj\Debug\net9.0\.NET CORE WEB API Projects.MvcApplicationPartsAssemblyInfo.cs
+D:\Courses\Back-end Courses\.Net\.NET CORE WEB API Projects\GettingStarted\obj\Debug\net9.0\.NET CORE WEB API Projects.MvcApplicationPartsAssemblyInfo.cache

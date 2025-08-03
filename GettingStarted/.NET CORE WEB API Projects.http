@@ -1,0 +1,6 @@
+@_NET_CORE_WEB_API_Projects_HostAddress = http://localhost:5274
+
+GET {{_NET_CORE_WEB_API_Projects_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
